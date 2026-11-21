@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+# Native projects are added in Phase 5 (cloud builds)
+ios/App/Pods/
+android/.gradle/
+android/app/build/

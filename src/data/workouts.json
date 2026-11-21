@@ -1,0 +1,1688 @@
+{
+  "version": 1,
+  "workouts": [
+    {
+      "id": "r1",
+      "sport": "run",
+      "type": "Easy",
+      "name": "Easy conversational run",
+      "minutes": 30,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Builds your aerobic base with little fatigue. You should be able to talk in full sentences the whole time.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "5 min brisk walk or very easy jog"
+        },
+        {
+          "zone": 2,
+          "text": "20 min easy running"
+        },
+        {
+          "zone": 1,
+          "text": "5 min walk to cool down"
+        }
+      ],
+      "tip": "If you cannot talk, slow down or walk. Easy runs are meant to feel too easy."
+    },
+    {
+      "id": "r2",
+      "sport": "run",
+      "type": "Run-walk",
+      "name": "Run-walk intervals",
+      "minutes": 35,
+      "level": {
+        "min": 1,
+        "max": 1
+      },
+      "intensity": 1,
+      "purpose": "The safest way to build running time when you are new. The walk breaks keep legs and tendons happy.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "5 min brisk walk"
+        },
+        {
+          "zone": 2,
+          "text": "8 × (2 min jog + 1 min walk)"
+        },
+        {
+          "zone": 1,
+          "text": "6 min walk"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "sport": "run",
+      "type": "Run-walk",
+      "name": "Run-walk progression",
+      "minutes": 40,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 1,
+      "purpose": "Longer running blocks with short walks. A good bridge towards 30 min of continuous running.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "5 min walk"
+        },
+        {
+          "zone": 2,
+          "text": "6 × (4 min jog + 1 min walk)"
+        },
+        {
+          "zone": 1,
+          "text": "5 min walk"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "sport": "run",
+      "type": "Easy",
+      "name": "Easy aerobic run",
+      "minutes": 45,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "The bread and butter of run training. Most of your running should look like this.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min very easy jog"
+        },
+        {
+          "zone": 2,
+          "text": "30 min steady and relaxed"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r20",
+      "sport": "run",
+      "type": "Easy",
+      "name": "Recovery jog",
+      "minutes": 20,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Gets blood flowing the day after a hard or long session.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "20 min very easy on soft ground if possible"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "sport": "run",
+      "type": "Technique",
+      "name": "Strides and drills",
+      "minutes": 35,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Better running form and leg speed without much fatigue. Strides are fast but short.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy jog"
+        },
+        {
+          "zone": 0,
+          "text": "Drills, 2 × 20 m each: high knees, butt kicks, A-skips"
+        },
+        {
+          "zone": 2,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 4,
+          "text": "6 × 20 s strides, walk back to recover"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ],
+      "tip": "Strides are relaxed and fast, around 5 km effort, never a sprint."
+    },
+    {
+      "id": "r8",
+      "sport": "run",
+      "type": "Long",
+      "name": "Short long run",
+      "minutes": 45,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 2,
+      "purpose": "Builds endurance for the run leg. Walk breaks are fine.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "5 min walk or very easy jog"
+        },
+        {
+          "zone": 2,
+          "text": "35 min easy, walk 1 min every 10 min if needed"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "sport": "run",
+      "type": "Long",
+      "name": "Long easy run",
+      "minutes": 60,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "The key endurance session of the week. Keep it conversational.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "45 min steady, conversational"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ],
+      "tip": "Bring water if it is longer than 60 min."
+    },
+    {
+      "id": "r7",
+      "sport": "run",
+      "type": "Long",
+      "name": "Long run with steady finish",
+      "minutes": 80,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Teaches you to hold form when tired, like the end of a race.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "55 min easy"
+        },
+        {
+          "zone": 3,
+          "text": "10 min steady, marathon effort"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "sport": "run",
+      "type": "Hills",
+      "name": "Gentle hill intro",
+      "minutes": 35,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 2,
+      "purpose": "Strength in running form. Hills build power with less impact than flat speed work.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 3,
+          "text": "6 × 30 s uphill at a strong effort, walk down"
+        },
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "sport": "run",
+      "type": "Hills",
+      "name": "Hill repeats",
+      "minutes": 40,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Builds leg strength and running economy.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy to a hill"
+        },
+        {
+          "zone": 4,
+          "text": "8 × 45 s uphill strong, jog or walk down"
+        },
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        }
+      ],
+      "tip": "Drive the arms, short quick steps, tall posture."
+    },
+    {
+      "id": "r9",
+      "sport": "run",
+      "type": "Tempo",
+      "name": "Tempo blocks",
+      "minutes": 40,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Raises the pace you can hold comfortably. Tempo is steady, not hard.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 3,
+          "text": "3 × 6 min tempo, 2 min easy jog between"
+        },
+        {
+          "zone": 1,
+          "text": "8 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "sport": "run",
+      "type": "Tempo",
+      "name": "Continuous tempo",
+      "minutes": 50,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "A longer steady block to build race-specific endurance.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy incl. 4 strides"
+        },
+        {
+          "zone": 3,
+          "text": "20 min tempo"
+        },
+        {
+          "zone": 1,
+          "text": "15 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "sport": "run",
+      "type": "Threshold",
+      "name": "Threshold intro 6 × 3 min",
+      "minutes": 40,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "A first taste of threshold. Short reps keep it manageable.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 4,
+          "text": "6 × 3 min at threshold, 1 min walk or jog"
+        },
+        {
+          "zone": 1,
+          "text": "7 min easy"
+        }
+      ],
+      "tip": "Threshold is about the pace you could race for one hour. You can say a few words, not sentences."
+    },
+    {
+      "id": "r11",
+      "sport": "run",
+      "type": "Threshold",
+      "name": "Threshold 4 × 5 min",
+      "minutes": 45,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "The classic threshold session. Lifts the pace you can sustain.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy + 4 strides"
+        },
+        {
+          "zone": 4,
+          "text": "4 × 5 min at threshold, 90 s jog"
+        },
+        {
+          "zone": 1,
+          "text": "8 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "sport": "run",
+      "type": "Threshold",
+      "name": "Threshold 3 × 10 min",
+      "minutes": 60,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Longer threshold reps for experienced runners.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy + strides"
+        },
+        {
+          "zone": 4,
+          "text": "3 × 10 min at threshold, 2 min jog"
+        },
+        {
+          "zone": 1,
+          "text": "11 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "sport": "run",
+      "type": "Threshold",
+      "name": "Threshold 2 × 15 min",
+      "minutes": 55,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Long threshold blocks, close to Olympic-distance run effort.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy"
+        },
+        {
+          "zone": 4,
+          "text": "2 × 15 min at threshold, 3 min jog"
+        },
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "sport": "run",
+      "type": "Intervals",
+      "name": "VO₂ max 5 × 3 min",
+      "minutes": 45,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Raises your aerobic ceiling. Hard, so give it a full recovery day after.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy + strides"
+        },
+        {
+          "zone": 5,
+          "text": "5 × 3 min hard, 2 min jog"
+        },
+        {
+          "zone": 1,
+          "text": "7 min easy"
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "sport": "run",
+      "type": "Brick",
+      "name": "Short brick run",
+      "minutes": 10,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 1,
+      "purpose": "Teaches your legs to run straight off the bike.",
+      "steps": [
+        {
+          "zone": 2,
+          "text": "10 min easy right after the bike, short quick steps"
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "sport": "run",
+      "type": "Brick",
+      "name": "Brick run off the bike",
+      "minutes": 15,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Race simulation. The first minutes feel odd; that is the point.",
+      "steps": [
+        {
+          "zone": 2,
+          "text": "5 min easy, start within 5 min of getting off the bike"
+        },
+        {
+          "zone": 3,
+          "text": "10 min at goal race effort"
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "sport": "bike",
+      "type": "Easy",
+      "name": "Recovery spin",
+      "minutes": 30,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Loosens the legs without adding fatigue.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "30 min very easy, light gear, 90+ rpm"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "sport": "bike",
+      "type": "Endurance",
+      "name": "Endurance ride 45",
+      "minutes": 45,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 1,
+      "purpose": "A short aerobic ride. Fine on a trainer.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "30 min steady, 85–95 rpm"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "sport": "bike",
+      "type": "Endurance",
+      "name": "Endurance ride",
+      "minutes": 60,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Builds the aerobic engine that carries you through the whole race.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "45 min steady, 85–95 rpm"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "sport": "bike",
+      "type": "Endurance",
+      "name": "Long endurance ride",
+      "minutes": 90,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Time in the saddle. Practise eating and drinking on the bike.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "70 min steady, eat and drink every 20 min"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "sport": "bike",
+      "type": "Endurance",
+      "name": "Long ride with tempo",
+      "minutes": 120,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Endurance with some race-pace work in the middle.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "60 min endurance"
+        },
+        {
+          "zone": 3,
+          "text": "3 × 10 min tempo, 5 min easy between"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "sport": "bike",
+      "type": "Brick",
+      "name": "Race-pace brick ride",
+      "minutes": 60,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Ride to race effort, then go straight into a brick run.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "35 min endurance"
+        },
+        {
+          "zone": 3,
+          "text": "10 min at race effort"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy, then change quickly to run shoes"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "sport": "bike",
+      "type": "Technique",
+      "name": "Cadence builder",
+      "minutes": 45,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Smoother pedalling and a higher cadence save your legs for the run.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        },
+        {
+          "zone": 2,
+          "text": "6 × (2 min at 100+ rpm, 2 min at 85 rpm)"
+        },
+        {
+          "zone": 2,
+          "text": "4 × 30 s single-leg focus each leg (trainer)"
+        },
+        {
+          "zone": 1,
+          "text": "6 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b15",
+      "sport": "bike",
+      "type": "Hills",
+      "name": "Climbing strength",
+      "minutes": 60,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Low-cadence work builds bike-specific strength.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy"
+        },
+        {
+          "zone": 3,
+          "text": "5 × 5 min big gear at 60–70 rpm, 3 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "8 min easy"
+        }
+      ],
+      "tip": "Stay seated and keep the upper body still."
+    },
+    {
+      "id": "b7",
+      "sport": "bike",
+      "type": "Tempo",
+      "name": "Tempo 3 × 10 min",
+      "minutes": 60,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Steady pressure for longer. Close to Olympic or 70.3 race effort.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy"
+        },
+        {
+          "zone": 3,
+          "text": "3 × 10 min tempo, 4 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "sport": "bike",
+      "type": "Tempo",
+      "name": "Sweet spot 2 × 15 min",
+      "minutes": 60,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Upper tempo: a lot of fitness for the fatigue it costs.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy"
+        },
+        {
+          "zone": 3,
+          "text": "2 × 15 min upper tempo (sweet spot), 5 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "13 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b13",
+      "sport": "bike",
+      "type": "Threshold",
+      "name": "Threshold intro 5 × 4 min",
+      "minutes": 45,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Short threshold reps to learn the effort.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy"
+        },
+        {
+          "zone": 4,
+          "text": "5 × 4 min at threshold, 2 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "5 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b9",
+      "sport": "bike",
+      "type": "Threshold",
+      "name": "Threshold 4 × 8 min",
+      "minutes": 60,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Builds sustainable power.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy with 3 × 1 min high cadence"
+        },
+        {
+          "zone": 4,
+          "text": "4 × 8 min at threshold, 3 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "7 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "sport": "bike",
+      "type": "Threshold",
+      "name": "Threshold 2 × 20 min",
+      "minutes": 75,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Long threshold blocks. A tough but very effective session.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy"
+        },
+        {
+          "zone": 4,
+          "text": "2 × 20 min at threshold, 5 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "15 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "sport": "bike",
+      "type": "Intervals",
+      "name": "VO₂ max 5 × 3 min",
+      "minutes": 50,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Short, hard efforts that raise your top end.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "15 min easy + 3 × 30 s spin-ups"
+        },
+        {
+          "zone": 5,
+          "text": "5 × 3 min hard, 3 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "10 min easy"
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "sport": "bike",
+      "type": "Intervals",
+      "name": "Over-unders",
+      "minutes": 60,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Alternating just above and below threshold. Teaches you to handle surges.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "12 min easy"
+        },
+        {
+          "zone": 4,
+          "text": "3 × 9 min as (2 min Z4 low, 1 min Z5) × 3, 4 min easy"
+        },
+        {
+          "zone": 1,
+          "text": "13 min easy"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "sport": "swim",
+      "type": "Technique",
+      "name": "First swim session",
+      "minutes": 25,
+      "level": {
+        "min": 1,
+        "max": 1
+      },
+      "intensity": 1,
+      "purpose": "Getting comfortable in the water: breathing, body position and kick.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "4 × 25 m easy, rest as long as you need"
+        },
+        {
+          "zone": 0,
+          "text": "6 × 25 m kick with a board"
+        },
+        {
+          "zone": 0,
+          "text": "4 × 25 m freestyle, breathe out fully into the water"
+        },
+        {
+          "zone": 1,
+          "text": "4 × 25 m easy, any stroke"
+        }
+      ],
+      "tip": "Exhale steadily through your nose and mouth under water. Holding your breath is the most common beginner problem."
+    },
+    {
+      "id": "s1",
+      "sport": "swim",
+      "type": "Technique",
+      "name": "Drill basics",
+      "minutes": 30,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 1,
+      "purpose": "Builds a better freestyle stroke with simple drills.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "200 m easy, rest as needed"
+        },
+        {
+          "zone": 0,
+          "text": "8 × 25 m kick with board, 20 s rest"
+        },
+        {
+          "zone": 0,
+          "text": "8 × 25 m catch-up drill, 20 s rest"
+        },
+        {
+          "zone": 2,
+          "text": "4 × 50 m easy freestyle, long strokes"
+        },
+        {
+          "zone": 1,
+          "text": "100 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "sport": "swim",
+      "type": "Technique",
+      "name": "Breathing and rotation",
+      "minutes": 35,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Bilateral breathing and rotation make you straighter and more relaxed in open water.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "300 m easy"
+        },
+        {
+          "zone": 0,
+          "text": "6 × 50 m side-kick 6-1-6 drill, 20 s rest"
+        },
+        {
+          "zone": 0,
+          "text": "6 × 50 m breathing every 3 strokes, 20 s rest"
+        },
+        {
+          "zone": 2,
+          "text": "4 × 50 m smooth, 15 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "100 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "sport": "swim",
+      "type": "Easy",
+      "name": "Recovery swim",
+      "minutes": 25,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Low-impact recovery after a long run or hard ride.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "600–1000 m very easy, mix strokes, pull buoy allowed"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "sport": "swim",
+      "type": "Endurance",
+      "name": "Aerobic 100s",
+      "minutes": 40,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 1,
+      "purpose": "Builds swim endurance in manageable pieces.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "200 m easy + 4 × 25 m drill"
+        },
+        {
+          "zone": 2,
+          "text": "10 × 100 m steady, 20 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "100 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "sport": "swim",
+      "type": "Endurance",
+      "name": "Continuous builder",
+      "minutes": 45,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Longer repeats that get you ready for continuous race swimming.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "300 m easy"
+        },
+        {
+          "zone": 2,
+          "text": "3 × 400 m steady, 30 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "200 m pull + 100 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "sport": "swim",
+      "type": "Endurance",
+      "name": "Pyramid",
+      "minutes": 45,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Variety keeps endurance sets interesting.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "300 m easy"
+        },
+        {
+          "zone": 2,
+          "text": "100-200-300-400-300-200-100 m, 20 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "100 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "sport": "swim",
+      "type": "Endurance",
+      "name": "Long steady swim",
+      "minutes": 60,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Race-distance confidence for Olympic and 70.3.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "400 m easy"
+        },
+        {
+          "zone": 2,
+          "text": "2 × 800 m steady, 60 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "200 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "sport": "swim",
+      "type": "Open water",
+      "name": "Sighting practice",
+      "minutes": 40,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Practise looking forward without losing rhythm. Works in a pool too.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "200 m easy"
+        },
+        {
+          "zone": 0,
+          "text": "6 × 50 m, lift eyes to sight every 6 strokes"
+        },
+        {
+          "zone": 3,
+          "text": "4 × 200 m race effort, sight every 8 strokes, 30 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "100 m easy"
+        }
+      ],
+      "tip": "Lift only your eyes above the water, \"crocodile eyes\", then breathe to the side."
+    },
+    {
+      "id": "s6",
+      "sport": "swim",
+      "type": "Threshold",
+      "name": "CSS 8 × 100 m",
+      "minutes": 45,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "CSS (critical swim speed) is your swim threshold. This is the key fitness set.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "300 m easy + 4 × 50 m build"
+        },
+        {
+          "zone": 4,
+          "text": "8 × 100 m at CSS pace, 15 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "200 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "sport": "swim",
+      "type": "Threshold",
+      "name": "CSS 4 × 200 m",
+      "minutes": 50,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Longer threshold reps for stronger swimmers.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "400 m easy + drills"
+        },
+        {
+          "zone": 4,
+          "text": "4 × 200 m at CSS pace, 20 s rest"
+        },
+        {
+          "zone": 2,
+          "text": "4 × 50 m pull"
+        },
+        {
+          "zone": 1,
+          "text": "200 m easy"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "sport": "swim",
+      "type": "Speed",
+      "name": "Speed 50s",
+      "minutes": 35,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 3,
+      "purpose": "Fast swimming for a strong race start and passing others.",
+      "steps": [
+        {
+          "zone": 1,
+          "text": "300 m easy"
+        },
+        {
+          "zone": 5,
+          "text": "8 × 50 m fast, 30 s rest"
+        },
+        {
+          "zone": 1,
+          "text": "200 m easy"
+        }
+      ]
+    },
+    {
+      "id": "st1",
+      "sport": "strength",
+      "type": "Strength",
+      "name": "Full-body foundation",
+      "minutes": 30,
+      "level": {
+        "min": 1,
+        "max": 2
+      },
+      "intensity": 2,
+      "purpose": "Basic strength that makes you more robust in all three sports.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Goblet squat 3 × 10"
+        },
+        {
+          "zone": 0,
+          "text": "Glute bridge 3 × 12"
+        },
+        {
+          "zone": 0,
+          "text": "Push-ups (knees are fine) 3 × 8"
+        },
+        {
+          "zone": 0,
+          "text": "Dead bug 3 × 8 each side"
+        },
+        {
+          "zone": 0,
+          "text": "Side plank 2 × 30 s each side"
+        }
+      ],
+      "tip": "Choose a weight where the last 2 reps are hard but your form stays clean."
+    },
+    {
+      "id": "st4",
+      "sport": "strength",
+      "type": "Strength",
+      "name": "Core for triathletes",
+      "minutes": 20,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "A stable trunk holds your position on the bike and in the water.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Plank 3 × 40 s"
+        },
+        {
+          "zone": 0,
+          "text": "Dead bug 3 × 10"
+        },
+        {
+          "zone": 0,
+          "text": "Bird dog 3 × 8 each side"
+        },
+        {
+          "zone": 0,
+          "text": "Pallof press 3 × 10 each side"
+        },
+        {
+          "zone": 0,
+          "text": "Hollow hold 3 × 20 s"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "sport": "strength",
+      "type": "Strength",
+      "name": "Runner's legs",
+      "minutes": 35,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Single-leg strength protects knees, hips and Achilles.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Bulgarian split squat 3 × 8 each"
+        },
+        {
+          "zone": 0,
+          "text": "Single-leg Romanian deadlift 3 × 8 each"
+        },
+        {
+          "zone": 0,
+          "text": "Slow calf raises 3 × 15"
+        },
+        {
+          "zone": 0,
+          "text": "Step-ups 3 × 10 each"
+        },
+        {
+          "zone": 0,
+          "text": "Copenhagen plank 2 × 20 s each"
+        }
+      ]
+    },
+    {
+      "id": "st3",
+      "sport": "strength",
+      "type": "Strength",
+      "name": "Swim strength: shoulders and back",
+      "minutes": 30,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Healthy shoulders and a strong pull.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Band pull-aparts 3 × 15"
+        },
+        {
+          "zone": 0,
+          "text": "Single-arm row 3 × 10 each"
+        },
+        {
+          "zone": 0,
+          "text": "Band external rotation 3 × 12"
+        },
+        {
+          "zone": 0,
+          "text": "Lat pulldown or pull-ups 3 × 6–8"
+        },
+        {
+          "zone": 0,
+          "text": "Y-T-W raises 2 × 8"
+        }
+      ]
+    },
+    {
+      "id": "st5",
+      "sport": "strength",
+      "type": "Strength",
+      "name": "Heavy strength (off-season)",
+      "minutes": 45,
+      "level": {
+        "min": 2,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Heavier, low-rep lifting builds strength without bulk. Best in the off-season.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Back squat or trap-bar deadlift 4 × 5"
+        },
+        {
+          "zone": 0,
+          "text": "Romanian deadlift 3 × 8"
+        },
+        {
+          "zone": 0,
+          "text": "Single-arm overhead press 3 × 8"
+        },
+        {
+          "zone": 0,
+          "text": "Weighted step-ups 3 × 8 each"
+        },
+        {
+          "zone": 0,
+          "text": "Farmer carry 3 × 40 m"
+        }
+      ]
+    },
+    {
+      "id": "st6",
+      "sport": "strength",
+      "type": "Strength",
+      "name": "Plyometrics and power",
+      "minutes": 30,
+      "level": {
+        "min": 3,
+        "max": 3
+      },
+      "intensity": 2,
+      "purpose": "Springy legs for better running economy. Only once you have a strength base.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Pogo jumps 3 × 20"
+        },
+        {
+          "zone": 0,
+          "text": "Box jumps 4 × 5"
+        },
+        {
+          "zone": 0,
+          "text": "Skater bounds 3 × 6 each"
+        },
+        {
+          "zone": 0,
+          "text": "Single-leg hops 3 × 8 each"
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "sport": "mobility",
+      "type": "Mobility",
+      "name": "Post-run mobility",
+      "minutes": 15,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Keeps calves, hips and hamstrings moving after running.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Calf stretch 2 × 45 s each"
+        },
+        {
+          "zone": 0,
+          "text": "Hip flexor lunge stretch 2 × 45 s each"
+        },
+        {
+          "zone": 0,
+          "text": "Hamstring floss 10 each"
+        },
+        {
+          "zone": 0,
+          "text": "90/90 hip switches × 10"
+        },
+        {
+          "zone": 0,
+          "text": "Foam roll quads and calves 3 min"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "sport": "mobility",
+      "type": "Mobility",
+      "name": "Swimmer's shoulders",
+      "minutes": 15,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Opens the chest and upper back for a longer reach.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Thoracic rotations 10 each side"
+        },
+        {
+          "zone": 0,
+          "text": "Doorway chest stretch 2 × 30 s"
+        },
+        {
+          "zone": 0,
+          "text": "Lat stretch on a bench 2 × 30 s"
+        },
+        {
+          "zone": 0,
+          "text": "Band dislocates × 15"
+        },
+        {
+          "zone": 0,
+          "text": "Child's pose 60 s"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "sport": "mobility",
+      "type": "Mobility",
+      "name": "Cyclist reset",
+      "minutes": 15,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Undoes the hunched bike position.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Couch stretch 60 s each side"
+        },
+        {
+          "zone": 0,
+          "text": "Cat-cow × 10"
+        },
+        {
+          "zone": 0,
+          "text": "Pigeon stretch 60 s each side"
+        },
+        {
+          "zone": 0,
+          "text": "Thoracic extension over a roller × 10"
+        },
+        {
+          "zone": 0,
+          "text": "Gentle neck rolls 30 s"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "sport": "mobility",
+      "type": "Mobility",
+      "name": "Full-body flow",
+      "minutes": 25,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "A complete mobility routine for a rest day.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "World's greatest stretch 5 each side"
+        },
+        {
+          "zone": 0,
+          "text": "Deep squat hold 3 × 30 s"
+        },
+        {
+          "zone": 0,
+          "text": "Hip circles 10 each direction"
+        },
+        {
+          "zone": 0,
+          "text": "Thread the needle 8 each side"
+        },
+        {
+          "zone": 0,
+          "text": "Down dog to cobra × 8"
+        },
+        {
+          "zone": 0,
+          "text": "Lying spinal twist 45 s each side"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "sport": "mobility",
+      "type": "Mobility",
+      "name": "Recovery yoga",
+      "minutes": 30,
+      "level": {
+        "min": 1,
+        "max": 3
+      },
+      "intensity": 1,
+      "purpose": "Slow, calm session for the day after your longest workout.",
+      "steps": [
+        {
+          "zone": 0,
+          "text": "Breathing in a seated position 2 min"
+        },
+        {
+          "zone": 0,
+          "text": "Cat-cow and child's pose 4 min"
+        },
+        {
+          "zone": 0,
+          "text": "Low lunge and half splits 6 min"
+        },
+        {
+          "zone": 0,
+          "text": "Pigeon each side 4 min"
+        },
+        {
+          "zone": 0,
+          "text": "Supine twist and legs up the wall 8 min"
+        },
+        {
+          "zone": 0,
+          "text": "Relax lying down 6 min"
+        }
+      ]
+    }
+  ]
+}
