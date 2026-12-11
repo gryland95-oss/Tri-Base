@@ -46,10 +46,10 @@ export const pace = (s: number) => {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 };
 
-/** "5:15" or "5.15" → seconds; anything else → null */
+/** "5:15", "5.15" or "5,15" → seconds; anything else → null */
 export const parsePace = (str: string | undefined | null) => {
   if (!str) return null;
-  const m = String(str).trim().match(/^(\d{1,2})[:.](\d{2})$/);
+  const m = String(str).trim().match(/^(\d{1,2})\s*[:.,]\s*([0-5]\d)$/);
   if (!m) return null;
   return +m[1] * 60 + +m[2];
 };

@@ -35,9 +35,9 @@ export function viewProfile() {
   <section class="card" style="display:flex;flex-direction:column;gap:12px">
     <div><h3>Training zones</h3><p class="muted">Optional. Add a test result to see your own paces and watts in every workout. Without them, use the feel and RPE column.</p></div>
     <div class="grid3">
-      <div class="field"><label for="pf-css">Swim CSS (min:s /100 m)</label><input type="text" id="pf-css" name="css" inputmode="decimal" placeholder="e.g. 2:05" value="${esc(p.thr.css)}"></div>
+      <div class="field"><label for="pf-css">Swim CSS (min:s /100 m)</label><input type="text" id="pf-css" name="css" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="e.g. 2:05" value="${esc(p.thr.css)}"></div>
       <div class="field"><label for="pf-ftp">Bike FTP (W)</label><input type="number" id="pf-ftp" name="ftp" inputmode="numeric" min="50" max="500" placeholder="e.g. 200" value="${esc(p.thr.ftp)}"></div>
-      <div class="field"><label for="pf-run">Run threshold (min:s /km)</label><input type="text" id="pf-run" name="run" inputmode="decimal" placeholder="e.g. 5:15" value="${esc(p.thr.run)}"></div>
+      <div class="field"><label for="pf-run">Run threshold (min:s /km)</label><input type="text" id="pf-run" name="run" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="e.g. 5:15" value="${esc(p.thr.run)}"></div>
     </div>
     <div id="zones">${zonesTable()}</div>
     <p class="muted" style="font-size:.85rem">How to test: run threshold is roughly your average pace for a hard 30 min solo run. FTP is about 95% of your average power for a 20 min all-out ride. CSS comes from a 400 m and 200 m time trial: (400 m time − 200 m time) ÷ 2.</p>
